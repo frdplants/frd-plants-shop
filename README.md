@@ -1,0 +1,1 @@
+# frd-plants-shop
